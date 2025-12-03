@@ -1,0 +1,100 @@
+# Laravel specific
+/vendor/
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.backup
+.env.production
+.env.*.local
+
+# Storage directory
+/storage/*.key
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/testing/
+/storage/framework/views/
+/storage/logs/
+!storage/framework/
+
+# Compiled class files
+*.phpc
+.phpstorm.meta.php
+_ide_helper.php
+*.DS_Store
+
+# Testing
+/coverage/
+.phpunit.result.cache
+/.phpunit.cache
+
+# Development tools
+Homestead.json
+Homestead.yaml
+Vagrantfile
+
+# Laravel IDE Helper
+_ide_helper_models.php
+
+# Deployment
+/public/hot
+/public/storage
+/public/build/
+
+# Build directories
+/resources/js/dist/
+
+# Composer
+/composer.phar
+
+# NPM/Yarn
+package-lock.json
+yarn.lock
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+.fleet/
+.nova/
+.zed/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+/storage/logs/*.log
+
+# Local development
+docker-compose.override.yml
+
+# Backup files
+*.backup
+*.bak
+
+# PHP Actor
+.phpactor.json
+
+# Auth json
+auth.json
+
+# Pail logs
+/storage/pail/
+
+# Laravel specific cache files
+bootstrap/cache/
+
+# Xdebug
+xdebug.log
